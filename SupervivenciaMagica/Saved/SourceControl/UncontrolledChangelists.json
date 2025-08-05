@@ -1,0 +1,15 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Lista de cambios no controlados predeterminada",
+			"files": [
+				"D:/UNREAL/souls/SupervivenciaMagica/SupervivenciaMagica/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"D:/UNREAL/souls/SupervivenciaMagica/SupervivenciaMagica/Content/Nivel_BosqueMagico.umap",
+				"D:/UNREAL/souls/SupervivenciaMagica/SupervivenciaMagica/Content/ThirdPerson/Maps/ThirdPersonMap_BuiltData.uasset",
+				"D:/UNREAL/souls/SupervivenciaMagica/SupervivenciaMagica/Content/BP_RecursoMadera.uasset"
+			]
+		}
+	]
+}
